@@ -1,5 +1,5 @@
 # Valetudo Vacuum Card
-A custom vacuum card for [Home Assistant](https://www.home-assistant.io/) designed to be used with [Valetudo](https://valetudo.cloud/) robot vacuums (although it may also work for other vaccum integrations). It takes inspiration and styling cues from [https://github.com/denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) as well as reuses his default vacuum image and animation code.
+A custom vacuum card for [Home Assistant](https://www.home-assistant.io/) designed to be used with [Valetudo](https://valetudo.cloud/) robot vacuums (although it may also work for other vacuum integrations). It takes inspiration and styling cues from [https://github.com/denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) as well as reuses his default vacuum image and animation code.
 
 ## How to Install
 1. Open the "Marketplace" from Home Assistant Settings.
@@ -27,13 +27,13 @@ error_entity: sensor.bb8_error
 detergent_entity: sensor.bb8_detergent
 bag_entity: sensor.bb8_bag
 water_level_entity: sensor.bb8_water_level
-# FOR SELECTIVE ROOM CLEANING ITS RECOMMENDED TO CREATE INPUT SELECT AND A SCRIPT (SEE BELOW)
+# FOR SELECTIVE ROOM CLEANING IT'S RECOMMENDED TO CREATE INPUT SELECT AND A SCRIPT (SEE BELOW)
 room_entity: input_select.downstairs_room
 room_script: script.downstairs_room
 ```
 
 ## Optional Inputs and Scripts
-It's recommended to create an input select to map your Valetudo segements to rooms in the way you want, as well as scripts that let you kick off targeted cleaning using the settings you prefer. In the example below, most rooms will be cleaned with two passes, but the bathroom will receive three passes on targeted cleaning.
+It's recommended to create an input select to map your Valetudo segments to rooms in the way you want, as well as scripts that let you kick off targeted cleaning using the settings you prefer. In the example below, most rooms will be cleaned with two passes, but the bathroom will receive three passes on targeted cleaning.
 
 ```yaml
 input_select:
