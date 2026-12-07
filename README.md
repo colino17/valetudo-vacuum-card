@@ -62,7 +62,8 @@ script:
 ```
 
 ## Screenshots
-
+<img width="578" height="672" alt="screenshot2" src="https://github.com/user-attachments/assets/355ffea0-963f-49e4-8419-edf9151ba0d4" />
+<img width="576" height="615" alt="screenshot1" src="https://github.com/user-attachments/assets/cd2fff5d-6277-4462-9e80-f84550dd1d21" />
 
 ## Disclosure
 Claude was heavily used to assist the development of the subject code.
